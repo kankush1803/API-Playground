@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Public API Playground</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-bar">
+            <h1><i class="fas fa-laptop-code"></i> API Playground</h1>
+            <button id="theme-toggle" class="btn-secondary">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="grid">
+            <!-- 1. Dog Finder -->
+            <section class="card" id="dog-card">
+                <div class="card-header">
+                    <h2><i class="fas fa-dog"></i> Dog Finder</h2>
+                    <p>Randomly fetch cute doggos</p>
+                </div>
+                <div class="card-body">
+                    <div id="dog-result" class="result-area"></div>
+                    <button onclick="getDog()" class="btn-primary" id="dog-btn">Get Dog</button>
+                </div>
+            </section>
+
+            <!-- 2. Joke Generator -->
+            <section class="card" id="joke-card">
+                <div class="card-header">
+                    <h2><i class="fas fa-laugh-squint"></i> Joke Generator</h2>
+                    <p>Random programming & general jokes</p>
+                </div>
+                <div class="card-body">
+                    <div id="joke-result" class="result-area"></div>
+                    <button onclick="getJoke()" class="btn-primary" id="joke-btn">Get Joke</button>
+                </div>
+            </section>
+
+            <!-- 3. Random User Profile -->
+            <section class="card" id="user-card">
+                <div class="card-header">
+                    <h2><i class="fas fa-user-circle"></i> Random User</h2>
+                    <p>Generate a fake identity</p>
+                </div>
+                <div class="card-body">
+                    <div id="user-result" class="result-area"></div>
+                    <button onclick="getUser()" class="btn-primary" id="user-btn">Get User</button>
+                </div>
+            </section>
+
+            <!-- 4. Anime Explorer (AI) -->
+            <section class="card" id="anime-card">
+                <div class="card-header">
+                    <h2><i class="fas fa-tv"></i> Anime Explorer</h2>
+                    <p>AI-powered recommendations</p>
+                </div>
+                <div class="card-body">
+                    <div class="input-group">
+                        <input type="text" id="anime-input" placeholder="e.g. Action, Sad, Cyberpunk...">
+                        <button onclick="getAnime()" class="btn-primary" id="anime-btn">Search</button>
+                    </div>
+                    <div id="anime-result" class="result-area"></div>
+                </div>
+            </section>
+
+            <!-- 5. Restaurant Explorer (AI) -->
+            <section class="card" id="restaurant-card">
+                <div class="card-header">
+                    <h2><i class="fas fa-utensils"></i> Restaurant Guide</h2>
+                    <p>AI local dining suggestions</p>
+                </div>
+                <div class="card-body">
+                    <div class="input-group">
+                        <input type="text" id="restaurant-input" placeholder="e.g. Tokyo Sushi, Paris Cafe...">
+                        <button onclick="getRestaurants()" class="btn-primary" id="res-btn">Find</button>
+                    </div>
+                    <div id="restaurant-result" class="result-area"></div>
+                </div>
+            </section>
+
+            <!-- 6. Quote of the Day (Bonus Card) -->
+            <section class="card" id="quote-card">
+                <div class="card-header">
+                    <h2><i class="fas fa-quote-left"></i> Daily Wisdom</h2>
+                    <p>Inspiration from ZenQuotes</p>
+                </div>
+                <div class="card-body">
+                    <div id="quote-result" class="result-area"></div>
+                    <button onclick="getQuote()" class="btn-primary" id="quote-btn">Get Quote</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>Built with Vanilla JavaScript & ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
